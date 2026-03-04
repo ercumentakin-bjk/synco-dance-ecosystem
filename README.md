@@ -1,11 +1,12 @@
-# SYNCO - Global Dance Ecosystem 🕺💃
+# SYNCO: AI-Powered Dance Ecosystem 🕺💃
 
 ![SYNCO Banner](https://raw.githubusercontent.com/massimolusso/synco/main/assets/banner_silver.png)
 
-Welcome to **SYNCO**, the world's first AI-powered professional dance ecosystem. This platform is designed to connect dancers, partners, and organizers through innovative technology and a premium aesthetic.
+Welcome to **SYNCO**, the world's first AI-powered professional dance ecosystem.
 
-## 💎 The Massimo Lusso Aesthetic
-SYNCO follows a strict **"Silver & Black"** design language.
+## 💎 Massimo Lusso Design Guide (Silver & Black)
+SYNCO follows a strict, premium design language.
+- **Core Aesthetic**: Gümüş & Siyah (Silver & Black)
 - **Primary Background**: `#000000` (Pitch Black)
 - **Primary Text/Accent**: `#C0C0C0` (Silver)
 - **Typography**: Montserrat (Headings) & Inter (Body)
