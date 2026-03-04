@@ -1,0 +1,1 @@
+ C:\\Projects\\DanceConnect\\mobile_app\\.dart_tool\\flutter_build\\cf1dafd71aa1c8b6b4141a4c2eeb48eb\\dart_build_result.json:  C:\\Projects\\DanceConnect\\mobile_app\\.dart_tool\\package_config.json C:\\Projects\\DanceConnect\\mobile_app\\pubspec.yaml C:\\src\\flutter\\bin\\cache\\dart-sdk\\version c:\\projects\\danceconnect\\mobile_app\\.dart_tool\\package_config.json
