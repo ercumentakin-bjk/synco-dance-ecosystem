@@ -42,7 +42,7 @@ Join real-time battles, vote for your favorite performers, and earn limited-edit
 ### Installation
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/massimolusso/synco.git
+   git clone https://github.com/ercumentakin-bjk/synco-dance-ecosystem.git
    ```
 2. **Setup Backend**:
    ```bash
